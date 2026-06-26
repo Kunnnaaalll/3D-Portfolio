@@ -26,7 +26,7 @@ export default function Resume() {
           <div className="relative rounded-2xl border border-white/10 overflow-hidden bg-white/5 backdrop-blur">
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/[0.03] to-transparent" />
             <iframe
-              src="https://docs.google.com/document/d/1w6pLyDLYJ-aihwXzhSi-sFq81J3uxVWt/preview"
+              src="https://drive.google.com/file/d/1ywMnSpGeP3Fe2nECpebH5jHXQWc8rmC2/preview"
               className="relative w-full h-[600px] md:h-[700px] border-0"
               title="Resume - Kunal Verma"
               allow="autoplay"

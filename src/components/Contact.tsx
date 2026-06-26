@@ -93,7 +93,7 @@ export default function Contact() {
 
           {/* Download Resume Button */}
           <motion.a
-            href="https://docs.google.com/document/d/1w6pLyDLYJ-aihwXzhSi-sFq81J3uxVWt/export?format=pdf"
+            href="https://drive.google.com/file/d/1ywMnSpGeP3Fe2nECpebH5jHXQWc8rmC2/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}
